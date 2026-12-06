@@ -1,4 +1,5 @@
+- been programming for 10 years (2016-present)
 - former corporate code monkey at [cloud computing consultants](https://cloudcomputingconsultants.com/) and [synergy bis](https://www.synergybis.com/)
-- former team lead on [celerform](https://celerform.com/)
+- used to be the team lead on [celerform](https://celerform.com/)
 - worked for multiple govt. agencies as a contractor incl. coast guard, navy, air force, usda, fema... prolly more i don't remember.
 - 12/5/25: i don't use 🚫 ai 🚫
